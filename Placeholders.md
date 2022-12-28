@@ -1,10 +1,24 @@
-Almsot all placeholder are built around the concept of object.  
-Each placeholder can contain a property, for example a player contains property such as `name, hp, x, y, z`.  
-We references these properties with `{player.name}, {player.hp}, {player.x}, {player.y}, {player.z}`.  
+Almsot all placeholder are built around the concept of object, it's like a container.   
+For example a **Player object** contains property such as `name, hp, x, y, z`.  
+We references these properties with a `.` separator, for example: `{player.name}`, `{player.hp}`, `{player.x}`, `{player.y}`, `{player.z}`.  
 
-A property may also have another object, for example:  
-A `member` refers to a **Guild Member**, inside member will have a `user` property that contains `name, tag, id, avatarURL`.  
-We can reference them with `{member.user.name}, {member.user.tag}, {member.user.id}, {member.user.avatarURL}`.  
+It can also be nested, for example:  
+`member` refers to a **Guild Member** in this instance.  
+Inside a guild member object will have a `nickOrUsername` property (Nickname, or username of the user if none).    
+Then there's also a `user` object that contains `name, tag, id, avatarURL`.
+It can be represented with json below:
+```
+"member": {
+   "nickOrUsername": "My Nickname",
+   "user": {
+      "username": "LX86",
+      "tag": "LX86#2271",
+      "id": "204071499135582208",
+      "avatarURL": "https://link.to.avatar"
+   }
+}
+```
+We can reference them with `{member.user.username}, {member.user.tag}, {member.user.id}, {member.user.avatarURL}`.  
 
 ## Discord
 ### Guild
@@ -21,6 +35,7 @@ We can reference them with `{member.user.name}, {member.user.tag}, {member.user.
 - `topic` - Topic of the channel
 
 ### Guild Member
+**(Do not be confused with the User object below. A Guild Member object contains a User object, along with other guild-only property such as nickname)**
 - `nickOrUsername` - Nickname or member's username if no nickname  
 - `user` - **User** object of this member
 
@@ -42,4 +57,24 @@ We can reference them with `{member.user.name}, {member.user.tag}, {member.user.
 - `author` - The **Guild Member** object of the author of this message
 
 ## Minecraft
-WIP.
+### Server
+- `totalPlayerCount` - Total player count of the server
+- `maxPlayerCount` - Maximum player count of the server
+- `version` - Minecraft version the server is on (e.g. 1.19.2)
+
+### World
+- `name` - World ID
+- `difficulty` - Difficulty of the current world
+- `time` - Time of day
+- `playerCount` - Number of player on the current world
+
+### Player
+- `name` - Player name
+- `ping` - Player's ping, in millisecond
+- `team` - The name of the team the player is in. (Empty string if none)
+- `gamemode` - Gamemode the player is in. Either `Creative`, `Survival`, `Adventure` or `Spectator`
+- `x` - The X coordinate of the player
+- `y` - The Y coordinate of the player
+- `z` - The Z coordinate of the player
+- `hp` - The HP of the player. (20 is full)
+- `heart` - The heart of the player (10 is full)
