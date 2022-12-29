@@ -63,7 +63,7 @@ We can reference them with `{member.user.username}, {member.user.tag}, {member.u
 - `version` - Minecraft version the server is on (e.g. 1.19.2)
 
 ### World
-- `name` - World ID
+- `name` - The name of the current world. Either `Overworld`, `The Nether`, `The End`, or the world ID if it's a custom dimension
 - `difficulty` - Difficulty of the current world
 - `time` - Time of day
 - `playerCount` - Number of player on the current world
