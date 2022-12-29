@@ -1,4 +1,4 @@
-Almsot all placeholder are built around the concept of object, it's like a container.   
+Almost all placeholder are built around the concept of object, it's like a container.   
 For example a **Player object** contains property such as `name, hp, x, y, z`.  
 We references these properties with a `.` separator, for example: `{player.name}`, `{player.hp}`, `{player.x}`, `{player.y}`, `{player.z}`.  
 
@@ -71,10 +71,16 @@ We can reference them with `{member.user.username}, {member.user.tag}, {member.u
 ### Player
 - `name` - Player name
 - `ping` - Player's ping, in millisecond
-- `team` - The name of the team the player is in. (Empty string if none)
+- `team` - A **Team object** of the player's team.
 - `gamemode` - Gamemode the player is in. Either `Creative`, `Survival`, `Adventure` or `Spectator`
 - `x` - The X coordinate of the player
 - `y` - The Y coordinate of the player
 - `z` - The Z coordinate of the player
 - `hp` - The HP of the player. (20 is full)
 - `heart` - The heart of the player (10 is full)
+
+### Team
+- `name` - Name of the team (Empty string if none)
+- `prefix` - Prefix of the team (Empty string if none)
+- `suffix` - Suffix of the team (Empty string if none)
+- `displayName` - Display Name of the team (Empty string if none)
