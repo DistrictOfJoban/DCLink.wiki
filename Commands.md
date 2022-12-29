@@ -1,0 +1,5 @@
+- `/dclink disable <inbound/outbound>` - Disable inbound (Discord -> MC)/outbound (MC -> Discord) messages.
+- `/dclink enable <inbound/outbound>` - Enable inbound (Discord -> MC)/outbound (MC -> Discord) messages.
+- `/dclink reload` - Reload all configuration and initiate a re-login.
+- `/dclink save` - Save all configuration (You usually do not need to run this).
+- `/dclink status` - Show whether the bot is logged in, who are they logged in to, and whether inbound/outbound messages are enabled.
