@@ -12,7 +12,7 @@ It can be represented with json below:
    "nickOrUsername": "My Nickname",
    "user": {
       "username": "LX86",
-      "tag": "LX86#2271",
+      "username": "@lx86",
       "id": "204071499135582208",
       "avatarURL": "https://link.to.avatar"
    }
@@ -40,8 +40,10 @@ We can reference them with `{member.user.username}, {member.user.tag}, {member.u
 - `user` - **User** object of this member
 
 ### User
-- `username` - Username of the Discord User  
-- `tag` - Username + discriminator (Name#0000)  
+- `username` - The username of the Discord User  
+- `displayName` - The display name of the Discord User  
+- `tagOrUsername` - Username + discriminator (Name#0000), or return the @username if user are in the new username system.
+- `tagOrDisplayName` - Username + discriminator (Name#0000), or return the display name if user are in the new username system.  
 - `id` - ID of the user  
 - `avatarURL` - Avatar URL of the user
 
